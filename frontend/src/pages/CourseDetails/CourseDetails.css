@@ -1,0 +1,157 @@
+.course-details{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+padding:80px 8%;
+background:#F8F9FC;
+}
+
+.course-tag{
+display:inline-block;
+background:#EEEAFE;
+color:#6D5EF8;
+padding:8px 18px;
+border-radius:25px;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.course-left h1{
+font-size:48px;
+margin-bottom:20px;
+color:#1E293B;
+}
+
+.course-description{
+font-size:18px;
+color:#64748B;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.course-rating{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+margin-bottom:40px;
+font-weight:500;
+}
+
+.course-rating span{
+display:flex;
+align-items:center;
+gap:8px;
+color:#475569;
+}
+
+.learning-box,
+.curriculum{
+background:white;
+padding:30px;
+border-radius:20px;
+margin-bottom:30px;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+}
+
+.learning-box h2,
+.curriculum h2{
+margin-bottom:25px;
+}
+
+.learning-box ul{
+list-style:none;
+}
+
+.learning-box li{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:15px;
+}
+
+.lesson{
+padding:15px;
+border:1px solid #E2E8F0;
+border-radius:10px;
+margin-bottom:15px;
+display:flex;
+align-items:center;
+gap:10px;
+cursor:pointer;
+}
+
+.lesson:hover{
+background:#F8F9FC;
+}
+
+.purchase-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+position:sticky;
+top:100px;
+}
+
+.purchase-card img{
+width:100%;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+.purchase-card h2{
+font-size:38px;
+color:#6D5EF8;
+margin-bottom:20px;
+}
+
+.enroll-button,
+.wishlist-button{
+width:100%;
+padding:16px;
+border:none;
+border-radius:10px;
+margin-bottom:15px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+.enroll-button{
+background:#6D5EF8;
+color:white;
+}
+
+.wishlist-button{
+background:white;
+border:2px solid #6D5EF8;
+color:#6D5EF8;
+}
+
+.includes{
+margin-top:30px;
+}
+
+.includes h3{
+margin-bottom:15px;
+}
+
+.includes p{
+margin-bottom:12px;
+color:#64748B;
+}
+
+@media(max-width:992px){
+.course-details{
+grid-template-columns:1fr;
+padding:60px 20px;
+}
+
+.course-left h1{
+font-size:34px;
+}
+
+.purchase-card{
+position:static;
+}
+}

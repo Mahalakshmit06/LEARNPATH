@@ -1,0 +1,30 @@
+.reviews-section{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+margin-bottom:30px;
+}
+
+.reviews-section h2{
+margin-bottom:25px;
+}
+
+.review-card{
+padding:20px;
+border:1px solid #E2E8F0;
+border-radius:12px;
+margin-bottom:20px;
+}
+
+.stars{
+display:flex;
+gap:5px;
+color:#FFC107;
+margin:10px 0;
+}
+
+.review-card p{
+color:#64748B;
+line-height:1.7;
+}

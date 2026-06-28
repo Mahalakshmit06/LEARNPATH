@@ -1,0 +1,88 @@
+.categories{
+padding:90px 8%;
+background:#F8F9FC;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:42px;
+color:#1E293B;
+margin-bottom:15px;
+font-family:"Poppins",sans-serif;
+}
+
+.section-title p{
+font-size:18px;
+color:#64748B;
+}
+
+.categories-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.category-card{
+background:white;
+padding:35px;
+border-radius:18px;
+text-align:center;
+transition:.35s;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,.06);
+}
+
+.category-card:hover{
+transform:translateY(-10px);
+background:#6D5EF8;
+color:white;
+}
+
+.category-icon{
+width:80px;
+height:80px;
+margin:auto;
+margin-bottom:20px;
+background:#EEEAFE;
+color:#6D5EF8;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+font-size:34px;
+transition:.35s;
+}
+
+.category-card:hover .category-icon{
+background:white;
+}
+
+.category-card h3{
+margin-bottom:10px;
+font-size:22px;
+}
+
+.category-card p{
+font-size:16px;
+color:#64748B;
+}
+
+.category-card:hover p{
+color:white;
+}
+
+@media(max-width:768px){
+
+.categories{
+padding:60px 20px;
+}
+
+.section-title h2{
+font-size:32px;
+}
+
+}
